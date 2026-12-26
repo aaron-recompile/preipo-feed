@@ -2,7 +2,7 @@
   "schema": "preipo-card/v2.1",
   "company": "OpenAI",
   "dataset": "ipo",
-  "as_of": "2026-11-18",
+  "as_of": "2026-12-26",
   "currency": "USD",
   "verification": "mixed",
   "ipo_status": "OpenAI announced on 2026-06-08 that it had recently submitted a confidential draft S-1 to the SEC. The exact submission date was not disclosed in the announcement. A confidential submission is not a public prospectus or a commitment to list.",
@@ -66,7 +66,13 @@
     "verification": "reported",
     "latest_update_source": "fortune_altman_20260912",
     "latest_update_verification": "secondary",
-    "note": "The earlier possibility of listing sooner than 2027 is superseded by Altman’s subsequent public remarks excluding 2026."
+    "note": "The earlier possibility of listing sooner than 2027 is superseded by Altman’s subsequent public remarks excluding 2026.",
+    "latest_update": "2026-12: FT (via CoinDesk, 2026-12-01) reports the debut planned for the first half of 2027; OpenAI president Greg Brockman said 2027 is 'most likely' (Fortune, 2026-12-16). No public S-1 on EDGAR as of 2026-12-26.",
+    "latest_update_sources": [
+      "ft_via_coindesk_20261201",
+      "fortune_20261216",
+      "edgar_fts_openai_20261226"
+    ]
   },
   "ceo_timing_statement": {
     "speaker": "Sam Altman",
@@ -135,9 +141,26 @@
       "event": "CFO says the company will continue to look at 2027 for an IPO; new round at about $1.25T pre-money",
       "source": "cnbc_friar_20261106",
       "verification": "secondary"
+    },
+    {
+      "date": "2026-12-01",
+      "event": "FT: planned debut pushed into 1H 2027 while the private round is cut to ~$20B at ~$1.25T",
+      "source": "ft_via_coindesk_20261201",
+      "verification": "reported"
+    },
+    {
+      "date": "2026-12-16",
+      "event": "Brockman: 2027 the most likely year for an IPO",
+      "source": "fortune_20261216",
+      "verification": "secondary"
     }
   ],
-  "next_dates": [],
+  "next_dates": [
+    {
+      "date": "2027-06-30",
+      "what": "End of the reported 1H 2027 window; a public S-1 must appear at least 15 days before any roadshow"
+    }
+  ],
   "sources": {
     "openai_round_20260331": {
       "publisher": "OpenAI",
@@ -198,6 +221,24 @@
       "date": "2026-11-18",
       "type": "absence check: no public S-1/S-1/A/DRS for OpenAI",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22OpenAI%22&forms=S-1,S-1/A,DRS&dateRange=custom&startdt=2026-10-06&enddt=2026-11-18"
+    },
+    "ft_via_coindesk_20261201": {
+      "publisher": "CoinDesk (citing the Financial Times)",
+      "date": "2026-12-01",
+      "type": "news report",
+      "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation"
+    },
+    "fortune_20261216": {
+      "publisher": "Fortune",
+      "date": "2026-12-16",
+      "type": "news report (Brockman remarks at Brainstorm AI)",
+      "url": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/"
+    },
+    "edgar_fts_openai_20261226": {
+      "publisher": "SEC EDGAR full-text search",
+      "date": "2026-12-26",
+      "type": "registry check",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22OpenAI%20Group%22&forms=S-1,S-1/A,F-1&dateRange=custom&startdt=2026-06-01&enddt=2026-12-26"
     }
   },
   "changelog": [
@@ -212,6 +253,10 @@
     {
       "date": "2026-11-18",
       "change": "Re-checked EDGAR: still no public OpenAI registration statement. Added 2026-11-06 CFO statement pointing to 2027."
+    },
+    {
+      "date": "2026-12-26",
+      "change": "Re-checked EDGAR: still no public OpenAI registration statement. Timing updated: FT reports a 1H 2027 debut (via CoinDesk, 2026-12-01); Brockman calls 2027 most likely (Fortune, 2026-12-16)."
     }
   ],
   "disclaimer": "Factual figures compiled from public reporting, each with source and verification grade. Not investment advice.",

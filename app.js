@@ -34,17 +34,17 @@ const PRODUCTS = [
   {
     card: load("openai.json"), price: "0.01", tags: ["openai", "pre-ipo", "revenue", "valuation", "fundamentals", "funding", "ai"],
     description:
-      "Use when you need OpenAI pre-IPO fundamentals as JSON: FY2025 revenue, monthly revenue, ChatGPT users and subscribers, March 2026 round size and post-money valuation, new round target and valuation in talks, SoftBank bond financing and stake, valuation-to-run-rate multiple. Each number has its own source URL, verification grade and value type.",
+      "Use when you need OpenAI valuation, revenue and funding round data as JSON (updated Dec 2026): new round cut to ~$20B at ~$1.25T, ~$11B closed, March round $122B at $852B post-money, revenue run-rate ~$50B (Nov), 2026/2027 revenue guidance, Q3 operating loss, ChatGPT 1.2B weekly users, Microsoft/Amazon/SoftBank stakes from their filings. Each number has source URL, verification grade and value type.",
   },
   {
     card: load("anthropic-ipo.json"), price: "0.01", tags: ["anthropic", "ant", "ipo", "nasdaq", "valuation"],
     description:
-      "Use when you need Anthropic IPO (Nasdaq: ANT) terms as JSON: priced 2026-11-18 at $83 per share (above the $70-$78 range), upsized to 980M shares, 147M underwriter option, implied market cap at the IPO price, shares outstanding, first trade when it prints, $26B concurrent private placement (Google, NVIDIA, AMD, Broadcom, Micron, Microsoft, TSMC), underwriters, dated timeline of S-1, S-1/A, 8-A and Nasdaq listing. Each item has its SEC source and verification grade.",
+      "Use when you need Anthropic IPO (Nasdaq: ANT) data as JSON: $83 IPO price, final 424B4 share count, greenshoe exercised (1.127B shares, $93.5B gross, $119.5B with the $26B placement), first-day open/close, latest close and market cap vs IPO and Series H, lock-up end May 2027, underwriters, dated timeline of S-1, 424B4 and 8-K. Each item has its SEC source and verification grade.",
   },
   {
     card: load("openai-ipo.json"), price: "0.01", tags: ["openai", "ipo", "pre-ipo", "valuation", "funding", "timeline", "underwriters", "sam-altman", "chatgpt", "ai"],
     description:
-      "Use when you need OpenAI IPO status as JSON: confidential S-1 filing status and announcement date, reported 2027 listing expectations, Sam Altman ruling out a 2026 IPO, latest verified private funding round committed capital and post-money valuation, banks reported working on filing preparation (not confirmed underwriting mandates), and dated timeline. Each factual item has a source reference and verification grade; uncertain dates and unverified figures are omitted.",
+      "Use when you need OpenAI IPO status and timing as JSON (Dec 2026): confidential S-1 only, no public filing on EDGAR, debut reported for 1H 2027, Brockman calls 2027 most likely, Altman ruled out 2026, latest private round and valuation, banks reported, dated timeline. Each item has a source and verification grade; unverified dates are omitted.",
   },
 ].map((p) => ({ ...p, path: `/preipo/${p.card.company.toLowerCase()}/${p.card.dataset}` }));
 

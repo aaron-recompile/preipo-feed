@@ -2,7 +2,7 @@
   "schema": "preipo-card/v2.1",
   "company": "OpenAI",
   "dataset": "financials",
-  "as_of": "2026-11-18",
+  "as_of": "2026-12-26",
   "currency": "USD",
   "verification": "mixed",
   "verification_scale": {
@@ -85,7 +85,7 @@
       "source": "quartz_20260929",
       "verification": "reported",
       "superseded_by": "new_round_raised_2026_11",
-      "note": "Superseded: The round closed smaller than the $30B+ target: $11B first close (2026-11-06), about $15B raised by 2026-11-12."
+      "note": "Superseded: The round closed smaller than the $30B+ target: $11B first close (2026-11-06), about $15B raised by 2026-11-12. Superseded: target cut to ~$20B at ~$1.25T (FT, 2026-12-01)."
     },
     {
       "id": "new_round_valuation_2026_09",
@@ -96,7 +96,7 @@
       "source": "quartz_20260929",
       "verification": "reported",
       "superseded_by": "new_round_pre_money_2026_11",
-      "note": "Superseded: The round is at about $1.25T pre-money (CFO on record), below the $1.4T sought."
+      "note": "Superseded: The round is at about $1.25T pre-money (CFO on record), below the $1.4T sought. Superseded: target cut to ~$20B at ~$1.25T (FT, 2026-12-01)."
     },
     {
       "id": "softbank_hy_bond_2026_09",
@@ -342,6 +342,83 @@
         "new_round_pre_money_2026_11",
         "last_round_post_money_2026_03"
       ]
+    },
+    {
+      "id": "new_round_target_2026_12",
+      "value": 20000000000.0,
+      "value_type": "approx",
+      "period": "reported 2026-12-01",
+      "label": "New round target, cut from $30B (September)",
+      "source": "ft_via_coindesk_20261201",
+      "verification": "reported"
+    },
+    {
+      "id": "new_round_valuation_2026_12",
+      "value": 1250000000000.0,
+      "value_type": "approx",
+      "period": "reported 2026-12-01",
+      "label": "New round valuation, cut from at least $1.4T (pre/post not stated in this report; CFO's 2026-11-06 figure is pre-money)",
+      "source": "ft_via_coindesk_20261201",
+      "verification": "reported"
+    },
+    {
+      "id": "new_round_closed_2026_12",
+      "value": 11000000000.0,
+      "value_type": "approx",
+      "period": "reported 2026-12-16",
+      "label": "Amount closed in the round (first close early November), per one investor; still unfilled mid-December",
+      "source": "fortune_20261216",
+      "verification": "reported",
+      "note": "Same money as new_round_first_close_2026_11; do not add."
+    },
+    {
+      "id": "operating_loss_q3_2026",
+      "value": -13500000000.0,
+      "value_type": "approx",
+      "period": "Q3 2026",
+      "label": "Operating loss incl. stock-based compensation",
+      "source": "ft_via_coindesk_20261201",
+      "verification": "reported"
+    },
+    {
+      "id": "revenue_2026_forecast_to_investors",
+      "value": 35000000000.0,
+      "value_type": "approx",
+      "period": "FY2026 (forecast)",
+      "label": "FY2026 revenue OpenAI told investors to expect",
+      "source": "ft_via_coindesk_20261201",
+      "verification": "reported"
+    },
+    {
+      "id": "revenue_2027_forecast_to_investors",
+      "value": 105000000000.0,
+      "value_type": "approx",
+      "period": "FY2027 (forecast)",
+      "label": "FY2027 revenue OpenAI told investors to expect",
+      "source": "ft_via_coindesk_20261201",
+      "verification": "reported"
+    },
+    {
+      "id": "revenue_run_rate_annualized_2026_11",
+      "value": 50000000000.0,
+      "value_type": "approx",
+      "period": "end of November 2026",
+      "label": "Annualized revenue pace, flat vs end of September and about a fifth below OpenAI's Q4 forecast (WSJ internal figures)",
+      "source": "fortune_20261216",
+      "verification": "reported"
+    },
+    {
+      "id": "anthropic_to_openai_run_rate_ratio_2026_11",
+      "value": 1.62,
+      "value_type": "derived",
+      "period": "Oct/Nov 2026",
+      "label": "Anthropic Run-Rate Revenue (~$81B, S-1/A, 2026-10-31) / OpenAI run-rate (~$50B, end Nov)",
+      "verification": "derived",
+      "formula": "81e9 (Anthropic S-1/A No.3) / revenue_run_rate_annualized_2026_11",
+      "inherits_from": [
+        "revenue_run_rate_annualized_2026_11"
+      ],
+      "unit": "x"
     }
   ],
   "events": [
@@ -350,6 +427,18 @@
       "text": "Round framed as runway while a public listing is deferred; CEO said the company is stepping back from a public offering this year.",
       "source": "quartz_20260929",
       "verification": "secondary"
+    },
+    {
+      "date": "2026-12-01",
+      "text": "FT: round target cut to up to $20B at $1.25T (from $30B at >= $1.4T in September); investors given more time; debut planned for 1H 2027; Q3 operating loss ~$13.5B; revenue guided $35B (2026) and $105B (2027).",
+      "source": "ft_via_coindesk_20261201",
+      "verification": "reported"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Fortune: round still unfilled (about $11B closed per one investor); WSJ internal figures show end-November pace ~$50B/yr, about a fifth below Q4 forecast; enterprise 42% short of quarterly goal.",
+      "source": "fortune_20261216",
+      "verification": "reported"
     }
   ],
   "sources": {
@@ -436,6 +525,24 @@
       "date": "2026-11-10",
       "type": "company financial report of counterparty",
       "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q2fy2026_01_en.pdf"
+    },
+    "ft_via_coindesk_20261201": {
+      "publisher": "CoinDesk (citing the Financial Times)",
+      "date": "2026-12-01",
+      "type": "news report",
+      "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation"
+    },
+    "ft_20261201": {
+      "publisher": "Financial Times",
+      "date": "2026-12-01",
+      "type": "news report (paywalled; cited via CoinDesk)",
+      "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26"
+    },
+    "fortune_20261216": {
+      "publisher": "Fortune (citing WSJ internal figures and one investor)",
+      "date": "2026-12-16",
+      "type": "news report",
+      "url": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/"
     }
   },
   "changelog": [
@@ -454,6 +561,10 @@
     {
       "date": "2026-11-18",
       "change": "New round: about $1.25T pre-money (CFO on record), $11B first close 2026-11-06, about $15B raised by 2026-11-12, replacing the $30B+/$1.4T target. Run-rate about $50B (end of September), ChatGPT about 1.2B weekly users. Primary counterparty data from Microsoft's and Amazon's 10-Qs (MSFT ~24% as-converted; $10.0B MSFT revenue from OpenAI in Q3; Amazon $50.0B Series C) and SoftBank's Q2 FY2026 report ($99.6B fair value). Older figures kept and marked superseded. No public OpenAI S-1 on EDGAR as of 2026-11-18."
+    },
+    {
+      "date": "2026-12-26",
+      "change": "Round reset: target ~$20B at ~$1.25T (FT via CoinDesk, 2026-12-01), about $11B closed and still unfilled mid-December (Fortune, 2026-12-16). Added Q3 2026 operating loss ~-$13.5B, revenue guidance $35B (2026) / $105B (2027), end-November run-rate ~$50B (flat, ~20% below Q4 forecast), and Anthropic/OpenAI run-rate ratio ~1.62x. September $30B/$1.4T target marked superseded. All new items are press-reported; no OpenAI filing exists."
     }
   ],
   "disclaimer": "Factual figures compiled from public reporting, each with source and verification grade. Not investment advice.",

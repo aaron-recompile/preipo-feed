@@ -2,10 +2,10 @@
   "schema": "preipo-card/v2.1",
   "company": "Anthropic",
   "dataset": "ipo",
-  "as_of": "2026-11-18",
+  "as_of": "2026-12-26",
   "currency": "USD",
   "verification": "mixed",
-  "ipo_status": "Priced: Anthropic priced its IPO on 2026-11-18 at $83.00 per Class A share (above the $70-$78 range), upsized to 980,000,000 shares (956,351,354 new, 23,648,646 from selling stockholders); registration statement declared effective by the SEC on 2026-11-18; trading expected to begin on the Nasdaq Global Select Market as \"ANT\" on 2026-11-19; closing expected 2026-11-20; underwriters hold a 30-day option for up to 147,000,000 additional shares. Source: Anthropic press release. Final prospectus (424B4) not yet on EDGAR as of 2026-11-18; first trade pending.",
+  "ipo_status": "Listed and closed: Nasdaq Global Select Market, ticker ANT, first trade 2026-11-19 at an $83.00 IPO price (424B4 final prospectus filed 2026-11-19). Closed 2026-11-20 with the 147M-share underwriter option exercised in full: 1,127,000,000 Class A shares, about $93.5B gross ($91.6B to Anthropic), plus a $26.0B Class N placement (313,253,007 shares) = about $119.5B gross. First-day close $97.17 (+17.1%); latest close in this card $157.05 on 2026-12-24 (+89.2%), about $2.10T on 13,366,642,276 shares (basic). 180-day lock-up runs to about 2027-05-17. Sources: SEC EDGAR, Anthropic press releases, Nasdaq daily bars.",
   "verification_scale": {
     "primary": "company filing or company statement, checked directly",
     "secondary": "major outlet reporting a company statement or document",
@@ -285,7 +285,7 @@
         "concurrent_private_placement",
         "ipo_price_final"
       ],
-      "note": "Approximate until the final prospectus states the count; placement shares are rounded per investor."
+      "note": "Superseded 2026-12-26 by shares_outstanding_post_offering_final (424B4: 13,219,642,276). Kept for history."
     },
     {
       "id": "implied_market_cap_at_ipo_price",
@@ -299,7 +299,7 @@
         "ipo_price_final",
         "shares_outstanding_post_offering_at_final_price"
       ],
-      "note": "Press figures of ~$1.4-1.5T are on a fully diluted basis (options, RSUs and other equity awards) and are not computed here."
+      "note": "Press figures of ~$1.4-1.5T are on a fully diluted basis (options, RSUs and other equity awards) and are not computed here. Superseded 2026-12-26 by implied_market_cap_at_ipo_price_final (final share count incl. option)."
     },
     {
       "id": "ipo_price_vs_range_high_pct",
@@ -336,6 +336,210 @@
       "source": "techcrunch_pricing_20261118",
       "verification": "reported",
       "note": "Includes options, RSUs and other awards; not computable from the filings this card uses. Compare against $1-per-$1B perp quotes (e.g. Hyperliquid io:ANTH), which track valuation, not shares outstanding."
+    },
+    {
+      "id": "price_to_underwriters_final",
+      "value": 82.43878,
+      "value_type": "exact",
+      "period": "Priced 2026-11-18",
+      "label": "Price to underwriters per base share (USD); no discount on option shares",
+      "source": "sec_fwp_pricing_20261118",
+      "verification": "primary",
+      "unit": "USD per share"
+    },
+    {
+      "id": "shares_outstanding_post_offering_final",
+      "value": 13219642276,
+      "value_type": "exact",
+      "period": "After offering and concurrent placement, excluding option",
+      "label": "Class A + N + T + E + F shares outstanding after the offering (final prospectus)",
+      "source": "sec_424b4_20261119",
+      "verification": "primary",
+      "unit": "shares",
+      "note": "Based on shares outstanding as of 2026-09-30 after the conversions described in the prospectus; not fully diluted. Supersedes the approximate re-based count."
+    },
+    {
+      "id": "shares_outstanding_post_offering_with_option",
+      "value": 13366642276,
+      "value_type": "exact",
+      "period": "After offering, placement and full option exercise",
+      "label": "Shares outstanding after the offering if the option is exercised in full (it was, per the closing release)",
+      "source": "sec_424b4_20261119",
+      "verification": "primary",
+      "unit": "shares"
+    },
+    {
+      "id": "net_proceeds_estimate_with_option",
+      "value": 117000000000.0,
+      "value_type": "approx",
+      "period": "Final prospectus estimate",
+      "label": "Estimated net proceeds to Anthropic (offering + concurrent placement), option exercised in full",
+      "source": "sec_424b4_20261119",
+      "verification": "primary"
+    },
+    {
+      "id": "underwriter_option_exercised_shares",
+      "value": 147000000,
+      "value_type": "exact",
+      "period": "Closed 2026-11-20",
+      "label": "Underwriter option exercised in full",
+      "source": "anthropic_ipo_close_20261120",
+      "verification": "primary",
+      "unit": "shares"
+    },
+    {
+      "id": "ipo_shares_sold_total_final",
+      "value": 1127000000,
+      "value_type": "exact",
+      "period": "Closed 2026-11-20",
+      "label": "Total Class A shares sold in the IPO incl. option (1,103,351,354 by Anthropic + 23,648,646 by sellers)",
+      "source": "anthropic_ipo_close_20261120",
+      "verification": "primary",
+      "unit": "shares"
+    },
+    {
+      "id": "ipo_gross_proceeds_closed",
+      "value": 93500000000.0,
+      "value_type": "approx",
+      "period": "Closed 2026-11-20",
+      "label": "IPO gross proceeds incl. option and selling stockholders",
+      "source": "anthropic_ipo_close_20261120",
+      "verification": "primary"
+    },
+    {
+      "id": "ipo_gross_proceeds_to_company_closed",
+      "value": 91600000000.0,
+      "value_type": "approx",
+      "period": "Closed 2026-11-20",
+      "label": "IPO gross proceeds received by Anthropic",
+      "source": "anthropic_ipo_close_20261120",
+      "verification": "primary"
+    },
+    {
+      "id": "total_gross_proceeds_incl_placement",
+      "value": 119500000000.0,
+      "value_type": "approx",
+      "period": "Closed 2026-11-20",
+      "label": "IPO + concurrent Class N placement, gross",
+      "source": "anthropic_ipo_close_20261120",
+      "verification": "primary"
+    },
+    {
+      "id": "concurrent_placement_shares_final",
+      "value": 313253007,
+      "value_type": "exact",
+      "period": "Closed 2026-11-20",
+      "label": "Class N shares sold at $83 to AMD, Broadcom, Google, Micron, Microsoft, NVIDIA and TSMC Partners",
+      "source": "sec_8k_20261125",
+      "verification": "primary",
+      "unit": "shares"
+    },
+    {
+      "id": "implied_market_cap_at_ipo_price_final",
+      "value": 1109431308908,
+      "value_type": "derived",
+      "period": "At $83, after full option",
+      "label": "Market cap at the IPO price on final share count (basic, not fully diluted)",
+      "verification": "derived",
+      "formula": "ipo_price_final * shares_outstanding_post_offering_with_option",
+      "inherits_from": [
+        "ipo_price_final",
+        "shares_outstanding_post_offering_with_option"
+      ]
+    },
+    {
+      "id": "first_day_open",
+      "value": 111.5,
+      "value_type": "exact",
+      "period": "2026-11-19",
+      "label": "First-day opening price, Nasdaq ANT",
+      "source": "nasdaq_ant_daily_20261224",
+      "verification": "secondary",
+      "unit": "USD per share"
+    },
+    {
+      "id": "first_day_close",
+      "value": 97.17,
+      "value_type": "exact",
+      "period": "2026-11-19",
+      "label": "First-day closing price, Nasdaq ANT",
+      "source": "nasdaq_ant_daily_20261224",
+      "verification": "secondary",
+      "unit": "USD per share"
+    },
+    {
+      "id": "first_day_close_vs_ipo_pct",
+      "value": 17.1,
+      "value_type": "derived",
+      "period": "2026-11-19",
+      "label": "First-day close vs IPO price, %",
+      "verification": "derived",
+      "formula": "(first_day_close / ipo_price_final - 1) * 100",
+      "inherits_from": [
+        "first_day_close",
+        "ipo_price_final"
+      ]
+    },
+    {
+      "id": "post_ipo_low_close",
+      "value": 81.91,
+      "value_type": "exact",
+      "period": "2026-11-19 to 2026-12-24",
+      "label": "Lowest daily close since listing (2026-11-24; below the $83 IPO price)",
+      "source": "nasdaq_ant_daily_20261224",
+      "verification": "secondary",
+      "unit": "USD per share"
+    },
+    {
+      "id": "latest_close",
+      "value": 157.05,
+      "value_type": "exact",
+      "period": "2026-12-24",
+      "label": "Latest daily close in this card (also the high close since listing)",
+      "source": "nasdaq_ant_daily_20261224",
+      "verification": "secondary",
+      "unit": "USD per share",
+      "note": "For a live quote use /preipo/anthropic/perps-vs-nasdaq (15-minute delayed)."
+    },
+    {
+      "id": "latest_close_vs_ipo_pct",
+      "value": 89.2,
+      "value_type": "derived",
+      "period": "2026-12-24",
+      "label": "Latest close vs IPO price, %",
+      "verification": "derived",
+      "formula": "(latest_close / ipo_price_final - 1) * 100",
+      "inherits_from": [
+        "latest_close",
+        "ipo_price_final"
+      ]
+    },
+    {
+      "id": "market_cap_at_latest_close",
+      "value": 2099231169446,
+      "value_type": "derived",
+      "period": "2026-12-24",
+      "label": "Market cap at latest close on final share count (basic, not fully diluted)",
+      "verification": "derived",
+      "formula": "latest_close * shares_outstanding_post_offering_with_option",
+      "inherits_from": [
+        "latest_close",
+        "shares_outstanding_post_offering_with_option"
+      ]
+    },
+    {
+      "id": "market_cap_at_latest_close_vs_series_h",
+      "value": 2.18,
+      "value_type": "derived",
+      "period": "2026-12-24",
+      "label": "Market cap at latest close / Series H post-money ($965B)",
+      "verification": "derived",
+      "formula": "market_cap_at_latest_close / last_private_post_money_2026_05",
+      "inherits_from": [
+        "market_cap_at_latest_close",
+        "last_private_post_money_2026_05"
+      ],
+      "unit": "x"
     }
   ],
   "underwriters": {
@@ -435,20 +639,40 @@
       "event": "IPO priced at $83.00 (above $70-$78 range), upsized to 980M shares; registration declared effective; Nasdaq ANT trading expected 2026-11-19",
       "source": "anthropic_ipo_pricing_20261118",
       "verification": "primary"
+    },
+    {
+      "date": "2026-11-19",
+      "event": "Final prospectus (424B4) and pricing FWP filed; S-8 registrations; first trade on Nasdaq (open $111.50, close $97.17)",
+      "source": "sec_424b4_20261119",
+      "verification": "primary"
+    },
+    {
+      "date": "2026-11-20",
+      "event": "IPO closed incl. full 147M-share option; concurrent $26.0B Class N placement closed; one Class F share issued to Anthropic Founders LLC (50.1% of votes)",
+      "source": "anthropic_ipo_close_20261120",
+      "verification": "primary"
+    },
+    {
+      "date": "2026-11-25",
+      "event": "Form 8-K: stockholders' agreement, Class N placement to seven strategic buyers, restated charter and bylaws",
+      "source": "sec_8k_20261125",
+      "verification": "primary"
+    },
+    {
+      "date": "2026-11-23",
+      "event": "First post-IPO Form 4 insider filings (four), another on 2026-12-01; no 10-Q or further 8-K as of 2026-12-26",
+      "source": "edgar_ant_submissions_20261226",
+      "verification": "primary"
     }
   ],
   "next_dates": [
     {
-      "date": "2026-11-19",
-      "what": "First trade on Nasdaq (ANT)"
+      "date": "2027-05-17",
+      "what": "Approximate end of the 180-day lock-up / market standoff (from the 2026-11-18 prospectus date; early-release terms may apply)"
     },
     {
-      "date": "2026-11-20",
-      "what": "Expected closing of the offering"
-    },
-    {
-      "date": "2026-12-18",
-      "what": "Approximate end of the 30-day underwriter option"
+      "date": "2027-03-31",
+      "what": "Approximate latest date for the first annual report (10-K, FY2026); exact deadline depends on filer status"
     }
   ],
   "sources": {
@@ -532,6 +756,42 @@
       "date": "2026-11-18",
       "type": "news report",
       "url": "https://fortune.com/2026/11/18/anthropic-prices-ipo-83-per-share-1-5-trillion/"
+    },
+    "sec_fwp_pricing_20261118": {
+      "publisher": "SEC EDGAR (Anthropic, PBC)",
+      "date": "2026-11-19",
+      "type": "free writing prospectus (final pricing term sheet)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm"
+    },
+    "sec_424b4_20261119": {
+      "publisher": "SEC EDGAR (Anthropic, PBC)",
+      "date": "2026-11-19",
+      "type": "final prospectus (Rule 424(b)(4))",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+    },
+    "sec_8k_20261125": {
+      "publisher": "SEC EDGAR (Anthropic, PBC)",
+      "date": "2026-11-25",
+      "type": "Form 8-K (IPO closing, concurrent private placement, restated charter)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm"
+    },
+    "anthropic_ipo_close_20261120": {
+      "publisher": "Anthropic",
+      "date": "2026-11-20",
+      "type": "company press release (IPO closing incl. full option exercise)",
+      "url": "https://www.anthropic.com/news/ipo-close"
+    },
+    "nasdaq_ant_daily_20261224": {
+      "publisher": "Nasdaq daily bars via Yahoo Finance chart API",
+      "date": "2026-12-26",
+      "type": "market data (daily open/close, regular session)",
+      "url": "https://finance.yahoo.com/quote/ANT/history/"
+    },
+    "edgar_ant_submissions_20261226": {
+      "publisher": "SEC EDGAR",
+      "date": "2026-12-26",
+      "type": "filing index (checked 2026-12-26)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002130357&type=&dateb=&owner=include&count=40"
     }
   },
   "changelog": [
@@ -550,6 +810,10 @@
     {
       "date": "2026-11-18",
       "change": "Priced: $83.00 per share, 980M shares (956.35M new + 23.65M selling stockholders), 147M underwriter option, from Anthropic's pricing press release (primary). Implied market cap at $83 ~= $1.096T on basic shares outstanding re-based to final terms; press $1.4-1.5T is fully diluted. Final prospectus and first trade pending. Added reported fully diluted valuation (~$1.5T) as the like-for-like anchor for valuation-quoted perps."
+    },
+    {
+      "date": "2026-12-26",
+      "change": "IPO completed: added final prospectus (424B4) share counts (13,219,642,276 after offering; 13,366,642,276 with option), price to underwriters $82.43878, estimated net proceeds $117.0B; closing release (option exercised in full, 1,127,000,000 shares, $93.5B gross, $119.5B incl. placement); 8-K placement shares 313,253,007; first-day open/close $111.50/$97.17 and latest close $157.05 (2026-12-24, ~$2.10T basic). Approximate re-based share count and market cap marked superseded. Lock-up end ~2027-05-17 added to next dates."
     }
   ],
   "disclaimer": "Factual figures compiled from public reporting, each with source and verification grade. Not investment advice.",
