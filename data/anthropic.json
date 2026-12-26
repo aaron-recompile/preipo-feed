@@ -2,7 +2,7 @@
   "schema": "preipo-card/v2.3",
   "company": "Anthropic",
   "dataset": "financials",
-  "as_of": "2026-11-17",
+  "as_of": "2026-12-26",
   "currency": "USD",
   "verification": "mixed",
   "verification_scale": {
@@ -510,6 +510,10 @@
     {
       "date": "2026-11-18",
       "change": "v2.4: added nine-month 2026 results, Q2/Q3 2026 quarterly revenue, 2026-09-30 balance sheet and Run-Rate Revenue of about $81B as of 2026-10-31, all from S-1/A Amendment No. 3 (2026-11-17). FY2023-2025 figures unchanged versus the original S-1."
+    },
+    {
+      "date": "2026-12-26",
+      "change": "Re-checked EDGAR through 2026-12-26: 424B4 (2026-11-19) repeats the S-1/A No. 3 financials; 8-K (2026-11-25) has no new financial statements; no 10-Q filed. Figures unchanged. Next expected: FY2026 10-K."
     }
   ],
   "disclaimer": "Factual figures compiled from public reporting, each with source and verification grade. Not investment advice.",
